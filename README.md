@@ -1,69 +1,33 @@
 # Guilherme Gomes
 
-Estudante de **Análise e Desenvolvimento de Sistemas**, focado em automação, IA aplicada e sistemas para negócios.
+Estudante de **Análise e Desenvolvimento de Sistemas** na Anhanguera (2º semestre), estudando **Python** e construindo projetos de estudo para entrar na área de tecnologia.
 
-## O que estou construindo
+## O que estou estudando
 
-- Automações com Python
-- Dashboards e sistemas web
-- Soluções para oficinas e negócios locais
-- IA aplicada a processos reais
-
----
+- Python (curso na Udemy, aula a aula — ver [Python-udemy-studies](https://github.com/guigomes9858/Python-udemy-studies))
+- Lógica de programação e algoritmos
+- Automação e IA aplicada (interesse de estudo)
+- Git & GitHub
 
 ## Stack atual
 
-- Python
-- Selenium
-- HTML, CSS e JavaScript
+- Python (em estudo)
 - Git & GitHub
 - VS Code
-- Automação Web
 
----
+## Projetos de estudo
 
-## Projetos
-
-### 🚗 Sistemas e automação
-
-- **[gestao-oficina](https://github.com/guigomes9858/gestao-oficina)**
-  Sistema simples de gestão para oficinas: clientes, veículos e serviços, com dashboard.
-- **[whatsapp_automacao](https://github.com/guigomes9858/whatsapp_automacao)**
-  Envio automático de mensagens personalizadas via WhatsApp Web, com Python e Selenium.
-- **[dashboard-financeiro](https://github.com/guigomes9858/dashboard-financeiro)**
-  Controle financeiro em Python: lê um CSV e gera um relatório HTML com gráficos.
-
-### 🌐 Web
-
-- **[academia-landing-page](https://github.com/guigomes9858/academia-landing-page)**
-  Landing page moderna e responsiva para academia.
-- **[CALCULADORA](https://github.com/guigomes9858/CALCULADORA)**
-  Calculadora web com visual dark moderno.
-
-### 📚 Estudos
-
-- **[Python-udemy-studies](https://github.com/guigomes9858/Python-udemy-studies)**
-  Exercícios e anotações dos meus estudos de Python.
-
----
-
-## Estudos atuais
-
-- Python
-- Automação
-- Inteligência Artificial
-- Estruturação de SaaS
-- Integrações e produtividade
-
----
+- **[Python-udemy-studies](https://github.com/guigomes9858/Python-udemy-studies)** — exercícios e anotações das minhas aulas de Python
+- **[gestao-oficina](https://github.com/guigomes9858/gestao-oficina)** — sistema simples de gestão para oficinas: clientes, veículos e serviços
+- **[whatsapp_automacao](https://github.com/guigomes9858/whatsapp_automacao)** — envio automático de mensagens personalizadas via WhatsApp Web
+- **[dashboard-financeiro](https://github.com/guigomes9858/dashboard-financeiro)** — controle financeiro em Python: lê um CSV e gera relatório com gráficos
+- **[academia-landing-page](https://github.com/guigomes9858/academia-landing-page)** — landing page para academia
+- **[CALCULADORA](https://github.com/guigomes9858/CALCULADORA)** — calculadora web
 
 ## Objetivo
 
-Entrar no mercado de tecnologia criando soluções simples, úteis e escaláveis com automação e IA.
-
----
+Evoluir nos estudos de programação, construir projetos cada vez mais completos e entrar no mercado de tecnologia.
 
 ## Contato
 
-- GitHub: https://github.com/guigomes9858
-- LinkedIn: https://www.linkedin.com/in/guilherme-gomes-10354126b
+- LinkedIn: [Guilherme Gomes](https://www.linkedin.com/in/guilherme-gomes-10354126b)
